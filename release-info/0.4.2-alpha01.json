@@ -1,0 +1,59 @@
+{
+  "version": "0.4.2-alpha01",
+  "versionCode": 7,
+  "minSdk": 26,
+  "targetSdk": 36,
+  "abi": "arm64-v8a",
+  "sourceRepository": "Vsaisai/ultima-android",
+  "sourceBranch": "release/0.4.2",
+  "sourceCommit": "514d468b551ef26d5545bb9041d184c0c38f9150",
+  "sourceBase": "e3f969c05705c3385bcc64e24bc91212589e66b8",
+  "scope": [
+    "0.4.0 Network Core",
+    "0.4.1 Strategy Lab",
+    "0.4.2 Service Monitor"
+  ],
+  "certificateSha256": "d840fc3dee636518c5e6b89955aa9843525077c59bc77087c1b7717daddb5d73",
+  "nativeSha256": "493471551048f13c0f437941a2df7408546b543e712f156a50ca2365370ba008",
+  "files": [
+    {
+      "edition": "lite",
+      "name": "ultima-lite-0.4.2-alpha01-arm64.apk",
+      "bytes": 474345,
+      "sha256": "2289fce71136c2aa9f1a8cc29c49ac6279d0014a3850c3afed6007ee8c59414b",
+      "applicationId": "io.github.vsaisai.ultima.lite"
+    },
+    {
+      "edition": "full",
+      "name": "ultima-full-0.4.2-alpha01-arm64.apk",
+      "bytes": 1980447,
+      "sha256": "2adfbbbe83adc9082129aa1ec07543c2d6dd500847ea8870241e55e1bc9d971b",
+      "applicationId": "io.github.vsaisai.ultima"
+    }
+  ],
+  "validation": {
+    "releaseBuilds": "passed",
+    "hostSuites": 16,
+    "junitTests": 7,
+    "lint": {
+      "lite": {
+        "Warning": 16
+      },
+      "full": {
+        "Warning": 12,
+        "Hint": 1
+      }
+    },
+    "sourceInputsVerified": 722,
+    "zipAndElf16KiB": "passed",
+    "signatures": "passed",
+    "releaseScope": "passed",
+    "deviceTested": false,
+    "networkEffectivenessTested": false
+  },
+  "limitations": [
+    "APK installation, data preservation and VPN were not exercised on a physical Android device.",
+    "HTTPS responses and sample speed do not verify video playback, QUIC or Discord voice.",
+    "VersionCode 7 is lower than 0.4.4 code 9; ordinary in-place downgrade is not supported."
+  ]
+}
