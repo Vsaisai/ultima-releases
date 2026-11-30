@@ -1,5 +1,24 @@
 {
   "schema": 1,
   "stable": null,
-  "preview": null
+  "preview": {
+    "versionCode": 4,
+    "versionName": "0.3.1-alpha01",
+    "tag": "v0.3.1-alpha01",
+    "minSdk": 26,
+    "abi": "arm64-v8a",
+    "notes": "Встроенные обновления Lite и Full из публичного репозитория. Исправлен доменный SOCKS-запрос автотеста; добавлены проверки отмены и этап зависания движка. Первый переход со старых alpha требует экспорта профилей и переустановки из-за новой постоянной подписи. Реальная работа VPN и системной установки требует проверки на устройстве.",
+    "lite": {
+      "packageName": "io.github.vsaisai.ultima.lite",
+      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.3.1-alpha01/ultima-lite-0.3.1-alpha01-arm64.apk",
+      "size": 440889,
+      "sha256": "29f050c1bbe783b13bdcd1e8b98f6ad59eb1ed1c92ad0c9a8ba1f53959c2166e"
+    },
+    "full": {
+      "packageName": "io.github.vsaisai.ultima",
+      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.3.1-alpha01/ultima-full-0.3.1-alpha01-arm64.apk",
+      "size": 1930607,
+      "sha256": "f5b8380c95f69970d631be02cfc4e907573f940321ce51d23d397868f25bc06c"
+    }
+  }
 }
