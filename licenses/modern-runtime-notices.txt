@@ -752,6 +752,30 @@ License: The Apache Software License, Version 2.0
 License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
 Declared in Maven POM: com.squareup.okio:okio:3.17.0
 
+dev.rikka.shizuku:aidl:13.1.5
+-----------------------------
+License: MIT License
+License URL: https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE
+Declared in Maven POM: dev.rikka.shizuku:aidl:13.1.5
+
+dev.rikka.shizuku:api:13.1.5
+----------------------------
+License: MIT License
+License URL: https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE
+Declared in Maven POM: dev.rikka.shizuku:api:13.1.5
+
+dev.rikka.shizuku:provider:13.1.5
+---------------------------------
+License: MIT License
+License URL: https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE
+Declared in Maven POM: dev.rikka.shizuku:provider:13.1.5
+
+dev.rikka.shizuku:shared:13.1.5
+-------------------------------
+License: MIT License
+License URL: https://github.com/RikkaApps/Shizuku-API/blob/master/LICENSE
+Declared in Maven POM: dev.rikka.shizuku:shared:13.1.5
+
 org.jetbrains.kotlin:kotlin-stdlib:2.3.21
 -----------------------------------------
 License: Apache-2.0

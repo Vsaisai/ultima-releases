@@ -1,0 +1,76 @@
+{
+  "versionName": "0.4.4-alpha01",
+  "versionCode": 9,
+  "channel": "preview",
+  "abi": "arm64-v8a",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "compileSdk": 36,
+  "certificateSha256": "d840fc3dee636518c5e6b89955aa9843525077c59bc77087c1b7717daddb5d73",
+  "sourceRepository": "Vsaisai/ultima-android",
+  "sourceInputSnapshotSha256": "2608522b102671fba2e9a2e219bfcd0d3226287cf6a8038d95f347162917253f",
+  "toolchain": {
+    "JDK": "21.0.13.1+2",
+    "Gradle": "8.14.3",
+    "AGP": "8.13.2",
+    "Kotlin": "2.3.21",
+    "NDK": "29.0.14206865",
+    "CMake": "3.22.1"
+  },
+  "assets": [
+    {
+      "edition": "lite",
+      "apk": "ultima-lite-0.4.4-alpha01-arm64.apk",
+      "application_id": "io.github.vsaisai.ultima.lite",
+      "bytes": 490873,
+      "sha256": "6b20ed28da3392c6a709234ce8d34f21a78b484504c6a21c62670d1436b006a8",
+      "signature_verified": true,
+      "dex_class_count": 140,
+      "native_sha256": "a63cbe5eb90155924e31d7b609960871158af57bd5fd49370a604fc5b6527098"
+    },
+    {
+      "edition": "full",
+      "apk": "ultima-full-0.4.4-alpha01-arm64.apk",
+      "application_id": "io.github.vsaisai.ultima",
+      "bytes": 1998072,
+      "sha256": "3ff2407ddd97594050d0dff84ef3def3083eea44e58d8215d3de6171c55221c1",
+      "signature_verified": true,
+      "dex_class_count": 3274,
+      "native_sha256": "a63cbe5eb90155924e31d7b609960871158af57bd5fd49370a604fc5b6527098"
+    }
+  ],
+  "validation": {
+    "build": "passed",
+    "lint": {
+      "lite": {
+        "Warning": 16
+      },
+      "full": {
+        "Warning": 15,
+        "Hint": 1
+      }
+    },
+    "hostSuitesPassed": 16,
+    "junit": {
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "apkIdentitySignatureAbiJni16KiB": "passed",
+    "liteRuntimeIsolation": "passed",
+    "fullShizukuPackaging": "passed",
+    "inputSnapshotUnchanged": true,
+    "deviceExecution": false,
+    "networkExecution": false,
+    "uiRenderingForThisRelease": false
+  },
+  "limitations": [
+    "Physical-device installation, upgrade and traffic were not exercised.",
+    "HTTPS monitor does not prove video playback, QUIC or Discord voice.",
+    "Standalone SOCKS5 requires client-side DNS and numeric CONNECT destinations.",
+    "This is an alpha release."
+  ],
+  "sourceCommit": "9d9031ada50ef23a70dcce4fcbe5a8fe01006e49",
+  "sourceTree": "b6323cd47985fc25b0f3a2c8a3dd21868b7c9e7c"
+}

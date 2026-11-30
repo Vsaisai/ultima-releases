@@ -56,6 +56,14 @@ protobuf BSD notice; native/shared notices remain in both editions. The generato
 upstream notices. Compiler plugins and preview tools are build dependencies, not
 packaged application runtime.
 
+Full 0.4.4 additionally includes the Shizuku API/provider runtime (13.1.5) for
+optional, user-requested read-only route and Private DNS diagnostics. The original
+MIT notice is bundled in the Full APK and available at
+[`licenses/Shizuku-MIT.txt`](licenses/Shizuku-MIT.txt); its resolved runtime
+components and licenses are included in
+[`licenses/modern-runtime-notices.txt`](licenses/modern-runtime-notices.txt).
+Lite does not contain Shizuku. Basic VPN/SOCKS operation does not require Shizuku.
+
 Full additionally packages the upstream AndroidX graphics-path and DataStore
 counter ARM64 helper libraries. They are independent of the shared ByeDPI/HEV
 engine. Their metadata and hashes are recorded in the release validation directory.
