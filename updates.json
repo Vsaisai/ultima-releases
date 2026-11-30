@@ -2,23 +2,23 @@
   "schema": 1,
   "stable": null,
   "preview": {
-    "versionCode": 4,
-    "versionName": "0.3.1-alpha01",
-    "tag": "v0.3.1-alpha01",
+    "versionCode": 7,
+    "versionName": "0.4.2-alpha01",
+    "tag": "v0.4.2-alpha01",
     "minSdk": 26,
     "abi": "arm64-v8a",
-    "notes": "Встроенные обновления Lite и Full из публичного репозитория. Исправлен доменный SOCKS-запрос автотеста; добавлены проверки отмены и этап зависания движка. Первый переход со старых alpha требует экспорта профилей и переустановки из-за новой постоянной подписи. Реальная работа VPN и системной установки требует проверки на устройстве.",
+    "notes": "Накопительная версия 0.4.2 включает сетевое ядро 0.4.0, лабораторию сценариев 0.4.1 и монитор сервисов 0.4.2.\n\nДиагностика DNS/TCP/SOCKS/TLS/HTTP, тайм-ауты, отмена, перенаправления и отдельное прямое сравнение. В лаборатории — до 16 кандидатов, бюджет 30–600 секунд, два успешных прохода, два режима выбора, импорт ByeDPI и справочник параметров. Монитор проверяет компоненты YouTube/Discord и свои HTTPS-адреса в трёх раундах; необязательный образец загрузки ограничен 1 МиБ, весь запуск — тремя минутами и 3 МиБ прочитанных HTTP-данных.\n\nРедактор, история, откат, импорт/экспорт профилей и обновлятор сохранены. Оба APK используют постоянную подпись 0.3.1 и versionCode 7. Обновляйте ту же редакцию поверх 0.3.1 или 0.4.0. Поверх 0.4.4/code 9 обычная установка невозможна: это понижение версии. Для 0.3.0 и более старых alpha сохраняется требование экспорта и переустановки из-за другой подписи.\n\nОбе release-сборки прошли, Lint — 0 ошибок; пройдены 16 host-наборов и 7 JUnit-тестов. Установка, VPN и эффективность обхода на физическом телефоне здесь не проверены. HTTPS-ответы и скорость образца не подтверждают воспроизведение видео, QUIC или голос Discord.",
     "lite": {
       "packageName": "io.github.vsaisai.ultima.lite",
-      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.3.1-alpha01/ultima-lite-0.3.1-alpha01-arm64.apk",
-      "size": 440889,
-      "sha256": "29f050c1bbe783b13bdcd1e8b98f6ad59eb1ed1c92ad0c9a8ba1f53959c2166e"
+      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.4.2-alpha01/ultima-lite-0.4.2-alpha01-arm64.apk",
+      "size": 474345,
+      "sha256": "2289fce71136c2aa9f1a8cc29c49ac6279d0014a3850c3afed6007ee8c59414b"
     },
     "full": {
       "packageName": "io.github.vsaisai.ultima",
-      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.3.1-alpha01/ultima-full-0.3.1-alpha01-arm64.apk",
-      "size": 1930607,
-      "sha256": "f5b8380c95f69970d631be02cfc4e907573f940321ce51d23d397868f25bc06c"
+      "url": "https://github.com/Vsaisai/ultima-releases/releases/download/v0.4.2-alpha01/ultima-full-0.4.2-alpha01-arm64.apk",
+      "size": 1980447,
+      "sha256": "2adfbbbe83adc9082129aa1ec07543c2d6dd500847ea8870241e55e1bc9d971b"
     }
   }
 }
