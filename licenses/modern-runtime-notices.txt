@@ -1,0 +1,825 @@
+ULTIMA Full - modern Android runtime notices
+
+Generated from the resolved Full release graph and Maven POM licenses.
+The list includes BOM and multiplatform metadata coordinates used to
+align versions. R8 may remove or inline unused code from these libraries.
+These dependencies are not present in the Lite runtime graph.
+
+Apache-2.0.txt contains the full Apache License 2.0 terms.
+Additional artifact license/notice texts listed below are copied without
+modification from the resolved upstream AAR/JAR files.
+The DataStore protobuf runtime is redistributed under BSD-3-Clause.
+Compiler, build and screenshot-test tools are not APK runtime components.
+
+androidx.activity:activity-compose:1.13.0
+-----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.activity:activity-compose:1.13.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.activity:activity-ktx:1.13.0
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.activity:activity-ktx:1.13.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.activity:activity:1.13.0
+---------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.activity:activity:1.13.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.annotation:annotation-experimental:1.4.1
+-------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.annotation:annotation-experimental:1.4.1
+
+androidx.annotation:annotation-jvm:1.10.0
+-----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.annotation:annotation-jvm:1.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.annotation:annotation:1.10.0
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.annotation:annotation:1.10.0
+
+androidx.arch.core:core-common:2.2.0
+------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.arch.core:core-common:2.2.0
+
+androidx.arch.core:core-runtime:2.2.0
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.arch.core:core-runtime:2.2.0
+
+androidx.autofill:autofill:1.0.0
+--------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.autofill:autofill:1.0.0
+
+androidx.collection:collection-jvm:1.6.0
+----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.collection:collection-jvm:1.6.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.collection:collection-ktx:1.6.0
+----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.collection:collection-ktx:1.6.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.collection:collection:1.6.0
+------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.collection:collection:1.6.0
+
+androidx.compose.animation:animation-android:1.11.4
+---------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.animation:animation-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.animation:animation-core-android:1.11.4
+--------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.animation:animation-core-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.animation:animation-core:1.11.4
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.animation:animation-core:1.11.4
+
+androidx.compose.animation:animation:1.11.4
+-------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.animation:animation:1.11.4
+
+androidx.compose.foundation:foundation-android:1.11.4
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.foundation:foundation-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.foundation:foundation-layout-android:1.11.4
+------------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.foundation:foundation-layout-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.foundation:foundation-layout:1.11.4
+----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.foundation:foundation-layout:1.11.4
+
+androidx.compose.foundation:foundation:1.11.4
+---------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.foundation:foundation:1.11.4
+
+androidx.compose.material3:material3-android:1.4.0
+--------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.material3:material3-android:1.4.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.material3:material3:1.4.0
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.material3:material3:1.4.0
+
+androidx.compose.material:material-ripple-android:1.11.4
+--------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.material:material-ripple-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.material:material-ripple:1.11.4
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.material:material-ripple:1.11.4
+
+androidx.compose.runtime:runtime-android:1.11.4
+-----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.runtime:runtime-annotation-android:1.11.4
+----------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-annotation-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.runtime:runtime-annotation:1.11.4
+--------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-annotation:1.11.4
+
+androidx.compose.runtime:runtime-retain-android:1.11.4
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-retain-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.runtime:runtime-retain:1.11.4
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-retain:1.11.4
+
+androidx.compose.runtime:runtime-saveable-android:1.11.4
+--------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-saveable-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.runtime:runtime-saveable:1.11.4
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime-saveable:1.11.4
+
+androidx.compose.runtime:runtime:1.11.4
+---------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.runtime:runtime:1.11.4
+
+androidx.compose.ui:ui-android:1.11.4
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-geometry-android:1.11.4
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-geometry-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-geometry:1.11.4
+--------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-geometry:1.11.4
+
+androidx.compose.ui:ui-graphics-android:1.11.4
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-graphics-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-graphics:1.11.4
+--------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-graphics:1.11.4
+
+androidx.compose.ui:ui-text-android:1.11.4
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-text-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-text:1.11.4
+----------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-text:1.11.4
+
+androidx.compose.ui:ui-tooling-preview-android:1.11.4
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-tooling-preview-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-tooling-preview:1.11.4
+---------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-tooling-preview:1.11.4
+
+androidx.compose.ui:ui-unit-android:1.11.4
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-unit-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-unit:1.11.4
+----------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-unit:1.11.4
+
+androidx.compose.ui:ui-util-android:1.11.4
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-util-android:1.11.4
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.compose.ui:ui-util:1.11.4
+----------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui-util:1.11.4
+
+androidx.compose.ui:ui:1.11.4
+-----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose.ui:ui:1.11.4
+
+androidx.compose:compose-bom:2026.06.01
+---------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.compose:compose-bom:2026.06.01
+
+androidx.concurrent:concurrent-futures:1.1.0
+--------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.concurrent:concurrent-futures:1.1.0
+
+androidx.core:core-ktx:1.18.0
+-----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.core:core-ktx:1.18.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.core:core-viewtree:1.0.0
+---------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.core:core-viewtree:1.0.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.core:core:1.18.0
+-------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.core:core:1.18.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.customview:customview-poolingcontainer:1.0.0
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.customview:customview-poolingcontainer:1.0.0
+
+androidx.datastore:datastore-android:1.3.0
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-android:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-core-android:1.3.0
+-----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-core-android:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-core-okio-jvm:1.3.0
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-core-okio-jvm:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-core-okio:1.3.0
+--------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-core-okio:1.3.0
+
+androidx.datastore:datastore-core:1.3.0
+---------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-core:1.3.0
+
+androidx.datastore:datastore-preferences-android:1.3.0
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-preferences-android:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-preferences-core-android:1.3.0
+-----------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-preferences-core-android:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-preferences-core:1.3.0
+---------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-preferences-core:1.3.0
+
+androidx.datastore:datastore-preferences-external-protobuf:1.3.0
+----------------------------------------------------------------
+License: BSD-3-Clause
+License URL: https://opensource.org/licenses/BSD-3-Clause
+Declared in Maven POM: androidx.datastore:datastore-preferences-external-protobuf:1.3.0
+Included upstream text: DataStore-Protobuf-BSD-3-Clause.txt
+
+androidx.datastore:datastore-preferences-proto:1.3.0
+----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-preferences-proto:1.3.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.datastore:datastore-preferences:1.3.0
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore-preferences:1.3.0
+
+androidx.datastore:datastore:1.3.0
+----------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.datastore:datastore:1.3.0
+
+androidx.documentfile:documentfile:1.0.0
+----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.documentfile:documentfile:1.0.0
+
+androidx.dynamicanimation:dynamicanimation:1.0.0
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.dynamicanimation:dynamicanimation:1.0.0
+
+androidx.emoji2:emoji2:1.4.0
+----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.emoji2:emoji2:1.4.0
+
+androidx.graphics:graphics-path:1.0.1
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.graphics:graphics-path:1.0.1
+
+androidx.interpolator:interpolator:1.0.0
+----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.interpolator:interpolator:1.0.0
+
+androidx.legacy:legacy-support-core-utils:1.0.0
+-----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.legacy:legacy-support-core-utils:1.0.0
+
+androidx.lifecycle:lifecycle-common-java8:2.10.0
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-common-java8:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-common-jvm:2.10.0
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-common-jvm:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-common:2.10.0
+------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-common:2.10.0
+
+androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-livedata-core-ktx:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-livedata-core:2.10.0
+-------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-livedata-core:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-livedata:2.10.0
+--------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-livedata:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-process:2.10.0
+-------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-process:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-runtime-android:2.10.0
+---------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0
+-----------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime-compose-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-runtime-compose:2.10.0
+---------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime-compose:2.10.0
+
+androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0
+-------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime-ktx-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-runtime-ktx:2.10.0
+-----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime-ktx:2.10.0
+
+androidx.lifecycle:lifecycle-runtime:2.10.0
+-------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-runtime:2.10.0
+
+androidx.lifecycle:lifecycle-viewmodel-android:2.10.0
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0
+-------------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-compose-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0
+
+androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0
+-------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-ktx:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0
+----------------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.lifecycle:lifecycle-viewmodel-savedstate:2.10.0
+--------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel-savedstate:2.10.0
+
+androidx.lifecycle:lifecycle-viewmodel:2.10.0
+---------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.lifecycle:lifecycle-viewmodel:2.10.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.loader:loader:1.0.0
+----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.loader:loader:1.0.0
+
+androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+----------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.localbroadcastmanager:localbroadcastmanager:1.0.0
+
+androidx.navigationevent:navigationevent-android:1.0.0
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.navigationevent:navigationevent-android:1.0.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.navigationevent:navigationevent-compose-android:1.0.0
+--------------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.navigationevent:navigationevent-compose-android:1.0.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.navigationevent:navigationevent-compose:1.0.0
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.navigationevent:navigationevent-compose:1.0.0
+
+androidx.navigationevent:navigationevent:1.0.0
+----------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.navigationevent:navigationevent:1.0.0
+
+androidx.print:print:1.0.0
+--------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.print:print:1.0.0
+
+androidx.profileinstaller:profileinstaller:1.4.0
+------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.profileinstaller:profileinstaller:1.4.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.savedstate:savedstate-android:1.4.0
+--------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.savedstate:savedstate-android:1.4.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.savedstate:savedstate-compose-android:1.4.0
+----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.savedstate:savedstate-compose-android:1.4.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.savedstate:savedstate-compose:1.4.0
+--------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.savedstate:savedstate-compose:1.4.0
+
+androidx.savedstate:savedstate-ktx:1.4.0
+----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.savedstate:savedstate-ktx:1.4.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.savedstate:savedstate:1.4.0
+------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.savedstate:savedstate:1.4.0
+
+androidx.startup:startup-runtime:1.1.1
+--------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.startup:startup-runtime:1.1.1
+
+androidx.tracing:tracing-android:2.0.1
+--------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.tracing:tracing-android:2.0.1
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.tracing:tracing:2.0.1
+------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.tracing:tracing:2.0.1
+
+androidx.transition:transition:1.6.0
+------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.transition:transition:1.6.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.versionedparcelable:versionedparcelable:1.1.1
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.versionedparcelable:versionedparcelable:1.1.1
+
+androidx.window:window-core-android:1.5.0
+-----------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.window:window-core-android:1.5.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+androidx.window:window-core:1.5.0
+---------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.window:window-core:1.5.0
+
+androidx.window:window:1.5.0
+----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: androidx.window:window:1.5.0
+Included upstream text: AndroidX-Apache-2.0.txt
+
+com.google.guava:listenablefuture:1.0
+-------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: com.google.guava:guava-parent:26.0-android
+
+com.squareup.okio:okio-jvm:3.17.0
+---------------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: com.squareup.okio:okio-jvm:3.17.0
+
+com.squareup.okio:okio:3.17.0
+-----------------------------
+License: The Apache Software License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: com.squareup.okio:okio:3.17.0
+
+org.jetbrains.kotlin:kotlin-stdlib:2.3.21
+-----------------------------------------
+License: Apache-2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlin:kotlin-stdlib:2.3.21
+
+org.jetbrains.kotlinx:atomicfu-jvm:0.28.0
+-----------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:atomicfu-jvm:0.28.0
+
+org.jetbrains.kotlinx:atomicfu:0.28.0
+-------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:atomicfu:0.28.0
+
+org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0
+-------------------------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-coroutines-android:1.11.0
+
+org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.11.0
+---------------------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-coroutines-bom:1.11.0
+
+org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0
+--------------------------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-coroutines-core-jvm:1.11.0
+
+org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0
+----------------------------------------------------
+License: Apache-2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-coroutines-core:1.11.0
+
+org.jetbrains.kotlinx:kotlinx-serialization-bom:1.7.3
+-----------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-serialization-bom:1.7.3
+
+org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3
+----------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-serialization-core-jvm:1.7.3
+
+org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3
+------------------------------------------------------
+License: The Apache Software License, Version 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains.kotlinx:kotlinx-serialization-core:1.7.3
+
+org.jetbrains:annotations:23.0.0
+--------------------------------
+License: The Apache Software License, Version 2.0
+License URL: https://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jetbrains:annotations:23.0.0
+
+org.jspecify:jspecify:1.0.0
+---------------------------
+License: The Apache License, Version 2.0
+License URL: http://www.apache.org/licenses/LICENSE-2.0.txt
+Declared in Maven POM: org.jspecify:jspecify:1.0.0

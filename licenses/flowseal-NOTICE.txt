@@ -1,0 +1,14 @@
+ULTIMA contains selected domain lists and partial TCP scenario adaptations from
+Flowseal/zapret-discord-youtube, commit 7b09000c6dd41d616525c8f9ca9b66161fa0d6fe.
+Copyright (c) 2016-2026 bol-van; Copyright (c) 2024-2026 Flowseal.
+The original license file is preserved in flowseal-LICENSE.txt.
+
+The WinDivert and upstream Windows binary notes in that original file describe
+the upstream project. ULTIMA does not bundle WinDivert, Windows executables,
+zapret executables, Lua, or their fake payload files. Network processing uses
+separately licensed, pinned ByeDPI and HEV source builds.
+
+Adaptations preserve selected domains, TCP ports and cut positions only.
+They are not complete ports of the upstream scenarios. Each profile's notes
+document its source section and omitted operations. No upstream endorsement
+or equivalent network effectiveness is claimed.
