@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "versionName": "0.7.4-alpha01",
+  "versionCode": 16,
+  "status": "unstable alpha prerelease; device and network acceptance not performed",
+  "prerelease": true,
+  "sourceRepository": "https://github.com/Vsaisai/ultima-android",
+  "sourceCommit": "fda987ba1d312243fa1c206b90fbe4b4aae755bc",
+  "sourceTree": "92137c77f8a0be672647c6d9b894410bc5f4c925",
+  "minSdk": 26,
+  "targetSdk": 36,
+  "abi": "arm64-v8a",
+  "assets": [
+    {
+      "edition": "lite",
+      "name": "ultima-lite-0.7.4-alpha01-arm64.apk",
+      "bytes": 581719,
+      "sha256": "9f561ae58d8781dba9be65161673eee5bc47729cca1afcd2cdbe1ecc8644af2c",
+      "applicationId": "io.github.vsaisai.ultima.lite",
+      "certificateSha256": "d840fc3dee636518c5e6b89955aa9843525077c59bc77087c1b7717daddb5d73",
+      "embeddedCommit": "fda987ba1d312243fa1c206b90fbe4b4aae755bc"
+    },
+    {
+      "edition": "full",
+      "name": "ultima-full-0.7.4-alpha01-arm64.apk",
+      "bytes": 2105306,
+      "sha256": "0dfb0a92f0bf816632f0d9e2ec815040aacc5e6122c03b49a50b958cd88680ca",
+      "applicationId": "io.github.vsaisai.ultima",
+      "certificateSha256": "d840fc3dee636518c5e6b89955aa9843525077c59bc77087c1b7717daddb5d73",
+      "embeddedCommit": "fda987ba1d312243fa1c206b90fbe4b4aae755bc"
+    }
+  ],
+  "validation": {
+    "nativeHostSuites": 7,
+    "nativeIntegrity": "passed",
+    "junit": {
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "lint": {
+      "lite": {
+        "Error": 0,
+        "Warning": 29
+      },
+      "full": {
+        "Error": 0,
+        "Warning": 28,
+        "Hint": 1
+      }
+    },
+    "buildInputsUnchanged": 798,
+    "apkStaticVerification": "passed",
+    "embeddedSourceCommit": "verified",
+    "automaticVcsMetadata": "absent",
+    "sharedNativeSha256": "11d1e0fb8f49f78bb7e84edbe06229abefdd26e25108510fa37c509ae0e74713",
+    "sharedNativeByteIdentical": true,
+    "deviceExecution": false,
+    "networkExecution": false,
+    "deviceAcceptance": "not_performed",
+    "networkAcceptance": "not_performed"
+  },
+  "channel": "preview",
+  "sourceTag": "v0.7.4-alpha01",
+  "releaseUrl": "https://github.com/Vsaisai/ultima-releases/releases/tag/v0.7.4-alpha01",
+  "publicationAuthorization": {
+    "decision": "D-017",
+    "date": "2026-12-01",
+    "timezone": "Europe/Moscow",
+    "scope": "Publish the existing verified 0.7.4-alpha01/code 16 Lite/Full pair as an unstable prerelease in preview before remaining device/network acceptance. Continue the previous plan and additional tests afterwards; beta/stable readiness is not granted."
+  },
+  "remainingWork": {
+    "status": "open",
+    "items": [
+      "Preserve HTTP reasons in ordinary automatic selection",
+      "Clarify DIRECT/VPN route labels",
+      "Independently verify stability and holdout",
+      "Account for per-address failures and assess IPv4/IPv6 separately",
+      "Complete Android/device/network acceptance for code 16"
+    ]
+  }
+}
