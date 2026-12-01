@@ -1,0 +1,364 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Vsaisai/ultima-android/docs/schemas/lokrach-suite.schema.json",
+  "title": "Lokrach runner 1 data-only suite",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "runnerVersion": {
+      "const": 1
+    },
+    "suiteId": {
+      "const": "lokrach-core"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "title": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 2000
+    },
+    "models": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/model"
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "networkCases": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/networkCase"
+      },
+      "minItems": 1,
+      "maxItems": 8
+    }
+  },
+  "required": [
+    "schema",
+    "runnerVersion",
+    "suiteId",
+    "revision",
+    "title",
+    "models",
+    "networkCases"
+  ],
+  "$defs": {
+    "condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "exactMethods": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "CONTROL",
+              "SPLIT",
+              "TLS_RECORD",
+              "DISORDER",
+              "FAKE"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "containsMethods": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "CONTROL",
+              "SPLIT",
+              "TLS_RECORD",
+              "DISORDER",
+              "FAKE"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "exactArgs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1024
+          },
+          "minItems": 0,
+          "maxItems": 128
+        },
+        "targetIndex": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "minBatch": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 264
+        },
+        "maxBatch": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 264
+        },
+        "minAttempt": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 264
+        },
+        "maxAttempt": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 264
+        }
+      },
+      "required": []
+    },
+    "expectation": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "terminal": {
+          "enum": [
+            "ANY",
+            "SELECTED",
+            "EXHAUSTED"
+          ]
+        },
+        "winnerMethods": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "CONTROL",
+              "SPLIT",
+              "TLS_RECORD",
+              "DISORDER",
+              "FAKE"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 4,
+          "uniqueItems": true
+        },
+        "minEvaluated": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 48
+        },
+        "maxEvaluated": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 48
+        },
+        "maxExcluded": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        }
+      },
+      "required": []
+    },
+    "rule": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "when": {
+          "$ref": "#/$defs/condition"
+        },
+        "outcome": {
+          "enum": [
+            "SUCCESS",
+            "DNS_ERROR",
+            "CONNECT_ERROR",
+            "SOCKS_ERROR",
+            "TLS_ERROR",
+            "HTTP_ERROR",
+            "TIMEOUT",
+            "CANCELLED",
+            "IO_ERROR"
+          ]
+        },
+        "elapsedMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60000
+        },
+        "httpStatus": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 599
+        }
+      },
+      "required": [
+        "when",
+        "outcome",
+        "elapsedMs"
+      ]
+    },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "purpose": {
+          "type": "string",
+          "maxLength": 1200
+        },
+        "targetUrls": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1024
+          },
+          "minItems": 1,
+          "maxItems": 3
+        },
+        "targetPolicy": {
+          "enum": [
+            "STRICT",
+            "BEST_EFFORT"
+          ]
+        },
+        "defaultOutcome": {
+          "enum": [
+            "SUCCESS",
+            "DNS_ERROR",
+            "CONNECT_ERROR",
+            "SOCKS_ERROR",
+            "TLS_ERROR",
+            "HTTP_ERROR",
+            "TIMEOUT",
+            "CANCELLED",
+            "IO_ERROR"
+          ]
+        },
+        "defaultElapsedMs": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 60000
+        },
+        "defaultHttpStatus": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 599
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/rule"
+          },
+          "minItems": 0,
+          "maxItems": 64
+        },
+        "referenceArgs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "maxLength": 1024
+          },
+          "minItems": 0,
+          "maxItems": 128
+        },
+        "holdoutBatches": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "expect": {
+          "$ref": "#/$defs/expectation"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "purpose",
+        "targetUrls",
+        "targetPolicy",
+        "defaultOutcome",
+        "defaultElapsedMs",
+        "rules"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "name": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "url": {
+          "type": "string",
+          "maxLength": 1024
+        }
+      },
+      "required": [
+        "name",
+        "url"
+      ]
+    },
+    "networkCase": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]{0,63}$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/target"
+          },
+          "minItems": 1,
+          "maxItems": 3
+        },
+        "rounds": {
+          "type": "integer",
+          "minimum": 3,
+          "maximum": 5
+        },
+        "timeoutMs": {
+          "type": "integer",
+          "minimum": 5000,
+          "maximum": 10000
+        },
+        "budgetSeconds": {
+          "type": "integer",
+          "minimum": 30,
+          "maximum": 300
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "targets",
+        "rounds",
+        "timeoutMs",
+        "budgetSeconds"
+      ]
+    }
+  }
+}
