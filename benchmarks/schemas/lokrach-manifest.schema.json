@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Lokrach suite manifest 1",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "minRunnerVersion": {
+      "const": 1
+    },
+    "suiteId": {
+      "const": "lokrach-core"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 2147483647
+    },
+    "sourceCommit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^benchmarks/suites/lokrach-core-r[1-9][0-9]*\\.json$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "bytes": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 262144
+    }
+  },
+  "required": [
+    "schema",
+    "minRunnerVersion",
+    "suiteId",
+    "revision",
+    "sourceCommit",
+    "path",
+    "sha256",
+    "bytes"
+  ]
+}

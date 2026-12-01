@@ -1,0 +1,514 @@
+{
+  "schema": 1,
+  "runnerVersion": 1,
+  "suiteId": "lokrach-core",
+  "revision": 2,
+  "title": "Локрах · базовый набор",
+  "notes": "Модели поиска — синтетические наблюдения. Сетевые проверки измеряют только выбранные HTTPS-ответы; видео, голос и расположение DPI не подтверждаются. Ревизия 2 добавляет модель временного дрейфа ранжирования; код исполнителя и APK для неё не меняются.",
+  "models": [
+    {
+      "id": "healthy_control",
+      "title": "Рабочий контроль",
+      "purpose": "Проверить три подтверждения без лишней модификации.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "SUCCESS",
+      "defaultElapsedMs": 100,
+      "rules": [],
+      "expect": {
+        "terminal": "SELECTED",
+        "winnerMethods": [
+          "CONTROL"
+        ],
+        "maxEvaluated": 1,
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "persistent_tls_failure",
+      "title": "Постоянный TLS-тайм-аут",
+      "purpose": "Проверить конечность поиска и отсутствие ложной победы.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [],
+      "expect": {
+        "terminal": "EXHAUSTED",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "failed_third_confirmation",
+      "title": "Отказ третьего подтверждения",
+      "purpose": "Две успешные серии не должны создавать победителя.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--split",
+              "1+s",
+              "--auto",
+              "none"
+            ],
+            "maxAttempt": 2
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "expect": {
+        "terminal": "EXHAUSTED",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "working_split",
+      "title": "Рабочее семейство SPLIT",
+      "purpose": "Проверить поиск и подтверждение доступного семейства.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "containsMethods": [
+              "SPLIT"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 180
+        }
+      ],
+      "expect": {
+        "terminal": "SELECTED",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "strict_mixed_dns_tls",
+      "title": "STRICT: смешанные DNS/TLS-отказы",
+      "purpose": "Отказ обязательной цели должен оставаться видимым.",
+      "targetUrls": [
+        "https://www.youtube.com/",
+        "https://discord.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "targetIndex": 1
+          },
+          "outcome": "DNS_ERROR",
+          "elapsedMs": 90
+        }
+      ],
+      "expect": {
+        "terminal": "EXHAUSTED",
+        "maxEvaluated": 1,
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "best_effort_fixed_scope",
+      "title": "BEST_EFFORT: фиксированная область",
+      "purpose": "Проверить честное исключение начальной DNS-цели и неизменность области сравнения.",
+      "targetUrls": [
+        "https://www.youtube.com/",
+        "https://discord.com/"
+      ],
+      "targetPolicy": "BEST_EFFORT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "targetIndex": 1
+          },
+          "outcome": "DNS_ERROR",
+          "elapsedMs": 90
+        },
+        {
+          "when": {
+            "containsMethods": [
+              "SPLIT"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "expect": {
+        "terminal": "SELECTED",
+        "maxExcluded": 1
+      }
+    },
+    {
+      "id": "depth_plateau",
+      "title": "Композиция за неудачной глубиной",
+      "purpose": "Измерить пропуск рабочего сочетания после неудачной ветки глубины 2.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--tlsrec",
+              "1+s",
+              "--split",
+              "1",
+              "--split",
+              "2+s",
+              "--auto",
+              "none"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "referenceArgs": [
+        "--timeout",
+        "5",
+        "--proto",
+        "tls",
+        "--tlsrec",
+        "1+s",
+        "--split",
+        "1",
+        "--split",
+        "2+s",
+        "--auto",
+        "none"
+      ],
+      "expect": {
+        "terminal": "ANY",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "unvisited_faster_family",
+      "title": "Более быстрое непосещённое семейство",
+      "purpose": "Оценить разведку всех семейств перед углублением первого успешного.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--fake",
+              "-1",
+              "--ttl",
+              "4",
+              "--fake-sni",
+              "www.google.com",
+              "--fake-tls-mod",
+              "rand",
+              "--auto",
+              "none"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        },
+        {
+          "when": {
+            "containsMethods": [
+              "SPLIT"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 900
+        }
+      ],
+      "referenceArgs": [
+        "--timeout",
+        "5",
+        "--proto",
+        "tls",
+        "--fake",
+        "-1",
+        "--ttl",
+        "4",
+        "--fake-sni",
+        "www.google.com",
+        "--fake-tls-mod",
+        "rand",
+        "--auto",
+        "none"
+      ],
+      "expect": {
+        "terminal": "ANY",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "after_confirmation_failure",
+      "title": "Отказ после окна подтверждения",
+      "purpose": "Измерить полезность отдельного holdout после трёх успешных серий.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--split",
+              "1+s",
+              "--auto",
+              "none"
+            ],
+            "maxAttempt": 3
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "holdoutBatches": 5,
+      "expect": {
+        "terminal": "ANY",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "transient_initial_exclusion",
+      "title": "Транзиентное начальное исключение",
+      "purpose": "Проверить повтор исключённых целей отдельно от основной области поиска.",
+      "targetUrls": [
+        "https://www.youtube.com/",
+        "https://discord.com/"
+      ],
+      "targetPolicy": "BEST_EFFORT",
+      "defaultOutcome": "TIMEOUT",
+      "defaultElapsedMs": 4000,
+      "rules": [
+        {
+          "when": {
+            "targetIndex": 1,
+            "maxBatch": 1
+          },
+          "outcome": "DNS_ERROR",
+          "elapsedMs": 90
+        },
+        {
+          "when": {
+            "targetIndex": 1
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        },
+        {
+          "when": {
+            "containsMethods": [
+              "SPLIT"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "holdoutBatches": 3,
+      "expect": {
+        "terminal": "ANY",
+        "maxExcluded": 1
+      }
+    },
+    {
+      "id": "mixed_target_timeouts",
+      "title": "Разные отказы по целям",
+      "purpose": "Сравнить голосование по сериям и распределение отказов отдельных целей.",
+      "targetUrls": [
+        "https://www.youtube.com/",
+        "https://discord.com/",
+        "https://example.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "TLS_ERROR",
+      "defaultElapsedMs": 90,
+      "rules": [
+        {
+          "when": {
+            "targetIndex": 0
+          },
+          "outcome": "TIMEOUT",
+          "elapsedMs": 4000
+        }
+      ],
+      "expect": {
+        "terminal": "EXHAUSTED",
+        "maxExcluded": 0
+      }
+    },
+    {
+      "id": "time_drift_ranking",
+      "title": "Временной дрейф ранжирования",
+      "purpose": "Проверить повторное сравнение финалистов на одинаковом временном участке: первые шесть серий имеют дополнительную модельную задержку 1000 мс, затем шум исчезает.",
+      "targetUrls": [
+        "https://www.youtube.com/"
+      ],
+      "targetPolicy": "STRICT",
+      "defaultOutcome": "SUCCESS",
+      "defaultElapsedMs": 500,
+      "rules": [
+        {
+          "when": {
+            "exactMethods": [
+              "CONTROL"
+            ]
+          },
+          "outcome": "TIMEOUT",
+          "elapsedMs": 4000
+        },
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--split",
+              "1+s",
+              "--auto",
+              "none"
+            ],
+            "maxBatch": 6
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 1100
+        },
+        {
+          "when": {
+            "maxBatch": 6
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 1500
+        },
+        {
+          "when": {
+            "exactArgs": [
+              "--timeout",
+              "5",
+              "--proto",
+              "tls",
+              "--split",
+              "1+s",
+              "--auto",
+              "none"
+            ]
+          },
+          "outcome": "SUCCESS",
+          "elapsedMs": 100
+        }
+      ],
+      "referenceArgs": [
+        "--timeout",
+        "5",
+        "--proto",
+        "tls",
+        "--split",
+        "1+s",
+        "--auto",
+        "none"
+      ],
+      "expect": {
+        "terminal": "ANY",
+        "maxExcluded": 0
+      }
+    }
+  ],
+  "networkCases": [
+    {
+      "id": "https_control",
+      "title": "Контрольные HTTPS-адреса",
+      "targets": [
+        {
+          "name": "Example",
+          "url": "https://example.com/"
+        },
+        {
+          "name": "Google HTTP 204",
+          "url": "https://www.google.com/generate_204"
+        }
+      ],
+      "rounds": 3,
+      "timeoutMs": 5000,
+      "budgetSeconds": 180
+    },
+    {
+      "id": "youtube_components",
+      "title": "YouTube: сайт и изображение",
+      "targets": [
+        {
+          "name": "YouTube · сайт",
+          "url": "https://www.youtube.com/"
+        },
+        {
+          "name": "YouTube · изображение",
+          "url": "https://i.ytimg.com/vi/jNQXAC9IVRw/hqdefault.jpg"
+        }
+      ],
+      "rounds": 3,
+      "timeoutMs": 5000,
+      "budgetSeconds": 180
+    },
+    {
+      "id": "discord_components",
+      "title": "Discord: сайт и адрес gateway",
+      "targets": [
+        {
+          "name": "Discord · сайт",
+          "url": "https://discord.com/"
+        },
+        {
+          "name": "Discord · адрес gateway",
+          "url": "https://discord.com/api/v10/gateway"
+        }
+      ],
+      "rounds": 3,
+      "timeoutMs": 5000,
+      "budgetSeconds": 180
+    }
+  ]
+}
