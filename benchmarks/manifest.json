@@ -2,9 +2,9 @@
   "schema": 1,
   "minRunnerVersion": 1,
   "suiteId": "lokrach-core",
-  "revision": 2,
-  "sourceCommit": "cd0abd5da06070169f3ed221e05b6f0a591beded",
-  "path": "benchmarks/suites/lokrach-core-r2.json",
-  "sha256": "323b700cd91a0ea0259a3b8d8d890399a9c5d3800d64e4f60171d5230acdcebc",
-  "bytes": 13605
+  "revision": 3,
+  "sourceCommit": "543048f1bf8dac080dddde20f4ddaed6ddc59209",
+  "path": "benchmarks/suites/lokrach-core-r3.json",
+  "sha256": "7f800c6e85631dc10d8477fec8ef62e766ce12cd1672e6c9bd4225825299688e",
+  "bytes": 26881
 }
